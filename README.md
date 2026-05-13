@@ -2,6 +2,10 @@
 
 Consumer flake for `kitty-extended-keys` with a light cherry-blossom theme.
 
+## Preview
+
+![Cherry blossom kitty theme screenshot](./assets/screenshot.png)
+
 Theme direction:
 
 - white background
